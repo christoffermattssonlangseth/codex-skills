@@ -1,0 +1,4 @@
+interface:
+  display_name: "KaroSpace R2 Uploader"
+  short_description: "Stage exported viewers and emit R2 upload commands."
+  default_prompt: "Prepare this exported KaroSpace viewer bundle for R2 upload, validate the sidecar files, and give me the exact dry-run and upload commands."

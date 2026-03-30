@@ -1,0 +1,4 @@
+interface:
+  display_name: "KaroSpace Export Py"
+  short_description: "Inspect .h5ad files and scaffold KaroSpace export examples."
+  default_prompt: "Inspect this spatial transcriptomics .h5ad, choose sensible KaroSpace defaults, and create a packaged sidecar example script."
